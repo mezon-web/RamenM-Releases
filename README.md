@@ -5,7 +5,9 @@
 写真風の食材を自由に盛り付けて、ローカルAIの審査員に採点・評論してもらうWindowsゲームです。
 具材186種類、スープ24種類、麺20種類、器24種類、香味油・調味料12種類。王道の一杯も、とんでもない創作も作れます。
 
-**[配布版 v0.4.54 をダウンロード](https://github.com/mezon-web/RamenM-Releases/releases/tag/v0.4.54)**
+**[最新版をダウンロード（v0.4.54・プレビュー版・Windows x64・7z）](https://github.com/mezon-web/RamenM-Releases/releases/download/v0.4.54/RamenStudio-v0.4.54.7z)**
+
+[更新内容](https://github.com/mezon-web/RamenM-Releases/releases/tag/v0.4.54) · [過去バージョン](https://github.com/mezon-web/RamenM-Releases/releases)
 
 ![ラーメンスタジオの画面](assets/game.png)
 
@@ -89,3 +91,5 @@ Get-FileHash -Algorithm SHA256 -LiteralPath '.\RamenStudio-v0.4.54.7z'
 
 このリポジトリでは配布版と利用者向け文書を公開しています。
 [変更履歴](CHANGELOG.md) / [第三者ソフトウェアの表記](THIRD-PARTY-NOTICES.md)
+
+<!-- 配布案内の更新手順: 実行用Assetは版番号付きのため、次回リリース公開時にREADMEの版番号・直リンク・展開先名を新しいAssetに合わせて更新する。更新内容・過去バージョンへのリンクを残し、匿名のHEADリクエスト等で直リンクの到達先を確認する。GitHub Actionsは使用しない。 -->

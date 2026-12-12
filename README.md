@@ -5,20 +5,20 @@
 写真風の食材を自由に盛り付けて、ローカルAIの審査員に採点・評論してもらうWindowsゲームです。
 具材186種類、スープ24種類、麺20種類、器24種類、香味油・調味料12種類。王道の一杯も、とんでもない創作も作れます。
 
-**[最新版をダウンロード（v0.4.54・プレビュー版・Windows x64・7z）](https://github.com/mezon-web/RamenM-Releases/releases/download/v0.4.54/RamenStudio-v0.4.54.7z)**
+**[最新版をダウンロード（v0.4.55・プレビュー版・Windows x64・7z）](https://github.com/mezon-web/RamenM-Releases/releases/download/v0.4.55/RamenStudio-v0.4.55.7z)**
 
-[更新内容](https://github.com/mezon-web/RamenM-Releases/releases/tag/v0.4.54) · [過去バージョン](https://github.com/mezon-web/RamenM-Releases/releases)
+[更新内容](https://github.com/mezon-web/RamenM-Releases/releases/tag/v0.4.55) · [過去バージョン](https://github.com/mezon-web/RamenM-Releases/releases)
 
 ![ラーメンスタジオの画面](assets/game.png)
 
 ## ダウンロード
 
-**[Windows用7z・v0.4.54（約145.2MB）](https://github.com/mezon-web/RamenM-Releases/releases/download/v0.4.54/RamenStudio-v0.4.54.7z)** をダウンロードしてください。AIモデルは未取得の場合だけ、アプリ内から約4.59GBを一度取得します。
+**[Windows用7z・v0.4.55（約145.2MB）](https://github.com/mezon-web/RamenM-Releases/releases/download/v0.4.55/RamenStudio-v0.4.55.7z)** をダウンロードしてください。AIモデルは未取得の場合だけ、アプリ内から約4.59GBを一度取得します。
 
 ### 起動する
 
 1. 7zファイルを [7-Zip](https://7-zip.org/) などで、フォルダごと展開します。
-2. `ラーメンスタジオ-v0.4.54` フォルダ内の **ラーメンスタジオ.exe** を起動します。
+2. `ラーメンスタジオ-v0.4.55` フォルダ内の **ラーメンスタジオ.exe** を起動します。
 3. AIモデルが未取得なら、上部の **AIの準備** からダウンロードします。取得中も盛り付けできます。
 4. 食材を盛り付けて **へい、お待ち！** を押すと、審査が始まります。
 
@@ -76,17 +76,18 @@ AIソフトの別途インストール、アカウント、APIキーは不要で
 
 具なしは具の加点がなく、実質60点まで。香味油は土台の味付けとして扱います。麺なしは土台0点で、今ある具の働きは評価します。空の器は0点です。意味のある組み合わせを探して、一杯を育ててみてください。
 
-今回の基準で殿堂入りを新しく記録します。保存レシピ・手動の性能設定・モデル保持時間は引き続き利用できます。旧ランキングと旧モデルのファイルは残ります。
-
 ## 更新と保存
 
-起動中のアプリを閉じてから、新しい版を別フォルダへ展開して起動してください。
-自動保存・殿堂入り・審査結果はPC内に保存され、モデルは `%LOCALAPPDATA%\RamenStudio\models` の共通保存先を再利用します。別PCへ作品を持ち運ぶには、ゲーム内で保存したレシピファイルを使ってください。
+設定・自動保存・殿堂入り・審査履歴を起動用EXEの隣の`UserData`に保存します。旧保存先のデータは残りますが、自動移行されず初期状態で始まります。今後の更新時は、終了後に`UserData`を新しいEXEの隣にコピーしてください。ダウンロード済みのAIモデルは引き続き共通の保存先から利用できます。
 
-配布ファイルのSHA-256は、Releaseの [SHA256SUMS.txt](https://github.com/mezon-web/RamenM-Releases/releases/download/v0.4.54/SHA256SUMS.txt) で確認できます。
+書き込み可能な場所にフォルダーごと展開してください。展開先を削除すると `UserData` も消えるので、必要な場合は先にバックアップしてください。
+
+AIモデルの共通保存先は `%LOCALAPPDATA%\RamenStudio\models` です。別PCへ作品を持ち運ぶには、ゲーム内で保存したレシピファイルを使ってください。
+
+配布ファイルのSHA-256は、Releaseの [SHA256SUMS.txt](https://github.com/mezon-web/RamenM-Releases/releases/download/v0.4.55/SHA256SUMS.txt) で確認できます。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\RamenStudio-v0.4.54.7z'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\RamenStudio-v0.4.55.7z'
 ```
 
 このリポジトリでは配布版と利用者向け文書を公開しています。

@@ -1,6 +1,6 @@
 <img src="assets/icon.png" width="64" alt="ラーメンスタジオ">
 
-# ラーメンスタジオ 🍜
+# ラーメンスタジオ 🍜　<sub><sup>[👏 Web拍手を送る](https://script.google.com/macros/s/AKfycbwu87NOfI1D063CgzvcfWmPQ9T2pOKdOXh_JVX5nop_zGRQxTA-IVnkT5i3uCxl1rCQSg/exec?app=44Op44O844Oh44Oz44K544K_44K444Kq)</sup></sub>
 
 写真風の食材を自由に盛り付けて、ローカルAIの審査員に採点・評論してもらうWindowsゲームです。
 具材186種類、スープ24種類、麺20種類、器24種類、香味油・調味料12種類。王道の一杯も、とんでもない創作も作れます。
@@ -9,7 +9,7 @@
 
 **[プレビュー版をダウンロード](https://github.com/mezon-web/RamenM-Releases/releases/download/v0.4.55/RamenStudio-v0.4.55.7z)**　｜　v0.4.55・Windows 10 / 11 x64・7z・約145.2 MB
 
-[遊び方](#遊び方)　｜　[更新内容](https://github.com/mezon-web/RamenM-Releases/releases/tag/v0.4.55)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/RamenM-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/RamenM-Releases/releases/download/v0.4.55/SHA256SUMS.txt)
+<sup>[遊び方](#遊び方)　｜　[更新内容](https://github.com/mezon-web/RamenM-Releases/releases/tag/v0.4.55)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/RamenM-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/RamenM-Releases/releases/download/v0.4.55/SHA256SUMS.txt)</sup>
 
 AI審査にはGemma 4 E4Bを使います。未取得の場合はゲーム内で**約4.59 GB**をダウンロードします。メモリ16 GB以上を推奨します。専用GPUは不要です。
 
